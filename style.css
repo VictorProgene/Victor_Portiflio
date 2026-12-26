@@ -235,8 +235,8 @@ header {
 /* Grid de skills (cards) */
 .skills-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
-  gap: 2rem;
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  gap: 1.5rem;
   margin-top: 2rem;
   justify-items: center;
 }
@@ -249,7 +249,7 @@ header {
   text-align: center;
   padding: 1rem;
   border-radius: 8px;
-  width: 6rem;
+  width: 7.5rem;
   height: 6rem;
   background-color: #f8f8f8;
   box-shadow: 0 0 8px rgba(0, 0, 0, 0.05);
@@ -264,9 +264,14 @@ header {
   font-size: 40px;
 }
 
+.skill-card img {
+  width: 40px;
+  height: 40px;
+}
+
 .skill-card span {
   font-weight: 600;
-  font-size: 0.95rem;
+  font-size: 0.9rem;
   color: #333;
 }
 
